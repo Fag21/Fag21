@@ -57,7 +57,7 @@ A full-stack rental marketplace built for the realities of the Ethiopian housing
 ## 📊 GitHub stats
 
 <p align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Fag21&show_icons=true&hide_border=true&bg_color=0B0B0C&title_color=FFFFFF&icon_color=FFFFFF&text_color=FFFFFF" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Fag21&show_icons=true&hide_border=true&bg_color=0B0B0C&title_color=FFFFFF&icon_color=FFFFFF&text_color=FFFFFF&include_all_commits=true&count_private=true&cache_seconds=1800" />
   <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fag21&layout=compact&hide_border=true&bg_color=0B0B0C&title_color=FFFFFF&text_color=FFFFFF" />
 </p>
 
